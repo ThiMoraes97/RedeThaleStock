@@ -1,0 +1,2 @@
+# RedeThaleStock
+Estoque Rede Thale
